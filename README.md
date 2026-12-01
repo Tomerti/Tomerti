@@ -1,14 +1,14 @@
 # 👨🏻‍💻 About me
 
-Hey, I’m Tomer Titinger 👋🏽
+Hey, I'm Tomer Titinger 👋
 
-I'm a Computer Science student at The Hebrew University of Jerusalem, with hands on experience across AI, computer vision, and complex technical environments.
+I'm a final-year B.Sc. Computer Science student at the Hebrew University of Jerusalem, currently seeking a full-time Software Engineering position.
 
-My background includes algorithm performance research at Elbit Systems, technical product coordination at Ness Technologies supporting Israel’s national biometric infrastructure, and venture evaluation through HUJI VC Club, where I analyze early stage startups and collaborate with founders on technology, product, and growth strategy.
+I'm particularly interested in algorithms, software engineering, and building practical applications from complex theoretical concepts.
 
-Before university, I served as an Electronic Warfare Commander in the Israel Defense Forces, leading teams in mission critical environments.
+My professional background includes computer vision and algorithm performance research at Elbit Systems, technical product experience at Ness Technologies, and military service as an Electronic Warfare Commander in the IDF.
 
-Outside of work, I train Brazilian Jiu-Jitsu and previously volunteered as a guide dog instructor; Timmy now supports a child on the autism spectrum.
+Outside of tech, I train Brazilian Jiu-Jitsu and previously volunteered as a guide dog puppy raiser.
 
 # 📝 Selected Projects
 
