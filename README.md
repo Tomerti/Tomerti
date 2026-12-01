@@ -19,7 +19,7 @@ An open-source interactive platform for building, simulating, and visualizing fi
 Large-scale computational genomics pipeline processing 35,788 collagen-gene variants across 1 TB of biological annotation data. Integrates five genomic data sources for variant normalization, functional annotation, pathogenicity scoring, and statistical analysis. Reduced query time against 80M+ dbNSFP records from 22 hours to 40 minutes (~33× speedup) through optimized SQLite indexing. Built with Python, Pandas, and SQLite.
 
 🖼️ [**NoiseForge**](https://github.com/Tomerti/NoiseForge)  
-Experimental “degenerative AI” platform for controlled corruption of text and images, built with FastAPI and custom image-processing pipelines.
+An experimental “degenerative AI” platform exploring the controlled corruption of text and images as an alternative to traditional generative models. Built with Python, FastAPI, and custom image-processing pipelines.
 
 ⚙️ [**Operating Systems**](https://github.com/Tomerti/Operating-Systems)  
 Academic projects exploring operating systems, MapReduce, multithreading, memory management, synchronization, and file systems.
