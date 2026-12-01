@@ -13,10 +13,10 @@ Outside of tech, I train Brazilian Jiu-Jitsu and previously volunteered as a gui
 # 📝 Selected Projects
 
 🔀 [**AutoMotion**](https://github.com/Tomerti/automotion)  
-Playground for finite automata: draw DFAs and NFAs, watch them run on a word one symbol at a time, and step through NFA → DFA conversion and minimization with every step explained. Built with TypeScript, React and a custom SVG renderer, with TikZ export.
+An open-source interactive platform for building, simulating, and visualizing finite automata. Features step-by-step algorithm walkthroughs for NFA-to-DFA conversion and DFA minimization, regular expression conversion, automatic graph layout, interactive lessons, and LaTeX import/export. Built with TypeScript, React, and a custom SVG renderer, with automated unit and end-to-end testing and a CI/CD pipeline.
 
 🧬 [**Collagen Variant Analysis Pipeline**](https://github.com/Tomerti/collagen-variant-analysis)  
-Large-scale computational genomics pipeline processing 35,000+ collagen variants across 1TB of biological data, reducing 80M+ dbNSFP query time from 22h → 40m using optimized SQLite indexing.
+Large-scale computational genomics pipeline processing 35,788 collagen-gene variants across 1 TB of biological annotation data. Integrates five genomic data sources for variant normalization, functional annotation, pathogenicity scoring, and statistical analysis. Reduced query time against 80M+ dbNSFP records from 22 hours to 40 minutes (~33× speedup) through optimized SQLite indexing. Built with Python, Pandas, and SQLite.
 
 🖼️ [**NoiseForge**](https://github.com/Tomerti/NoiseForge)  
 Experimental “degenerative AI” platform for controlled corruption of text and images, built with FastAPI and custom image-processing pipelines.
